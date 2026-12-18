@@ -40,6 +40,17 @@ Most sampling delays and field failures on custom front panels come from missing
 
 ---
 
+## Open 3D CAD & DXF Reference Packages (`cad-reference/`)
+
+Ready-to-import neutral `.STEP`, `.STL`, `1:1 .DXF`, `.PNG`, and `.PDF` engineering packages (CC BY 4.0, 100% original vendor-neutral geometry):
+
+| Package | CAD & Drawing Files | Engineering Scope | Technical Reference |
+|---|---|---|---|
+| **BSD-REF-MS01** | [cad-reference/README.md](cad-reference/README.md#1-bsd-ref-ms01--membrane-switch--graphic-overlay-housing-recess-reference) | Recessed housing pocket, adhesive sealing land & ZIF tail clearance (`.STEP`, `.STL`, `.DXF`, `.PNG`, `.PDF`) | [Custom Membrane Switches](https://www.baoshengda-tech.com/custom-membrane-switch/) · [Graphic Overlays](https://www.baoshengda-tech.com/graphic-overlay-film-panel/) |
+| **BSD-REF-LDS01** | [cad-reference/README.md](cad-reference/README.md#2-bsd-ref-lds01--conductive-liquid-leak-detection-sensor-hollow-cutout-pet-pad-reference) | `0.125 mm` PET hollow-cutout pad & `3M 467MP` liner *(conductive/water-based liquids only; excludes dielectric oils/Fluorinert/DI water)* | [Printed Leak Detection Sensors](https://www.baoshengda-tech.com/leak-detection-sensor/) |
+
+---
+
 ## How to Use in Your Engineering Workflow
 
 1. Pick the checklist matching your front-panel or sensor sub-assembly.
