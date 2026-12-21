@@ -1,0 +1,7 @@
+site_name: HMI & Membrane Switch DFM Engineering Reference
+site_description: Open mechanical DFM checklists, PET vs. PC graphic overlay selection matrix, and CC BY 4.0 STEP/DXF CAD reference package.
+docs_dir: docs
+theme:
+  name: readthedocs
+nav:
+  - DFM & CAD Reference: index.md
