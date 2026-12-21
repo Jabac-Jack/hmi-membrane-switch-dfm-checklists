@@ -10,6 +10,7 @@ Download free, vendor-neutral generic STEP, DXF, and PDF mechanical reference dr
 
 - **GitHub Repository (`cad-reference/` + 11 DFM Checklists):** [Jabac-Jack/hmi-membrane-switch-dfm-checklists](https://github.com/Jabac-Jack/hmi-membrane-switch-dfm-checklists/tree/main/cad-reference)
 - **Permanent CERN Zenodo Archive (DOI `10.5281/zenodo.25371258`):** [zenodo.org/records/25371258](https://zenodo.org/records/25371258)
+- **Live Interactive Tool:** [Interactive Membrane Switch Stack-Up & Housing Recess Depth Calculator (PET vs. PC Matrix)](https://www.baoshengda-tech.com/membrane-switch-stackup-calculator/) — estimate nominal layer thickness and enclosure recess range directly in your browser, compare PET vs. PC overlays, and attach the stack-up summary to an RFQ.
 
 Included generic models:
 
@@ -57,6 +58,7 @@ Maintained by **Shenzhen Baoshengda Technology Co., Ltd.** (Shenzhen, China; ind
 
 Explore core OEM engineering pages and technical resources:
 
+- [Interactive Stack-Up & Housing Recess Calculator](https://www.baoshengda-tech.com/membrane-switch-stackup-calculator/)
 - [Custom Membrane Switch OEM](https://www.baoshengda-tech.com/custom-membrane-switch/)
 - [Graphic Overlay Film Panels](https://www.baoshengda-tech.com/graphic-overlay-film-panel/)
 - [Waterproof Membrane Switch Solutions](https://www.baoshengda-tech.com/waterproof-membrane-switch/)
