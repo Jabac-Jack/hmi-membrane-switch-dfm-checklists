@@ -4,6 +4,11 @@ Open, editable Design-for-Manufacturing (DFM) engineering checklists for hardwar
 
 Maintained by **[Shenzhen Baoshengda Technology Co., Ltd. (Baoshengda)](https://www.baoshengda-tech.com/)** — an **ISO 9001:2015** and **IATF 16949:2016** certified custom OEM manufacturer in Shenzhen, China (incorporated 2007).
 
+> **Live Interactive Engineering Tools & Docs**
+> - **Stack-Up & Housing Recess Depth Calculator (PET vs. PC Matrix):** [baoshengda-tech.com/membrane-switch-stackup-calculator/](https://www.baoshengda-tech.com/membrane-switch-stackup-calculator/) — estimate nominal layer thickness & enclosure recess range online and attach the summary straight to an RFQ.
+> - **Formatted Documentation (Read the Docs):** [hmi-membrane-switch-dfm-checklists.readthedocs.io](https://hmi-membrane-switch-dfm-checklists.readthedocs.io/en/latest/)
+> - **Permanent CAD Archive (CERN Zenodo DOI):** [10.5281/zenodo.25371258](https://zenodo.org/records/25371258)
+
 ---
 
 ## Why Use These Checklists?
